@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">PRACTUIM EXAM</string>
+    <string name="btn_save_item">Save Item</string>
+    <string name="btn_view_list">View List</string>
+    <string name="btn_back_to_base">Back to Base</string>
+    <string name="lbl_add_gear">Add Gear</string>
+    <string name="lbl_item_name">Item Name</string>
+    <string name="lbl_quantity">Quantity</string>
+    <string name="lbl_category">Category</string>
+    <string name="lbl_comments">Comments</string>
+    <string name="loading_text">Loading your pack...</string>
+</resources>

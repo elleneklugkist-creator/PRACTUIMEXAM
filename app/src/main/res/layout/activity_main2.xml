@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/screen222">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp">
+
+
+
+        <!-- ADD GEAR SECTION LABEL -->
+
+        <!-- Item Name label -->
+        <TextView
+            android:id="@+id/lblAddGear"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="#EB1F3C22"
+            android:backgroundTint="#DA1F3C22"
+            android:fontFamily="casual"
+            android:text="Add Gear"
+            android:textColor="#F4F6F0"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/txtTotalItems" />
+
+        <TextView
+            android:id="@+id/txtTotalItems"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="120dp"
+            android:background="#1F3C22"
+            android:backgroundTint="#D91F3C22"
+            android:gravity="center"
+            android:padding="14dp"
+            android:text="Total Items Packed: 0"
+            android:textColor="#A8D5A2"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="1.0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/lblItemName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Item Name"
+            android:textColor="#E5EBE4"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lblAddGear" />
+
+        <!-- Item Name description -->
+        <TextView
+            android:id="@+id/lblItemNameDesc"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Type the name of the gear item (e.g. Tent, Water Bottle)"
+            android:textColor="#EAF2E9"
+            android:textSize="12sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lblItemName" />
+
+        <!-- Item Name input -->
+        <EditText
+            android:id="@+id/etItemName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:height="48dp"
+            android:hint="e.g.  Tent"
+            android:textColorHint="#4A5C4A"
+            android:inputType="textCapWords"
+            android:padding="10dp"
+            android:textColor="#D0E8D0"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lblItemNameDesc" />
+
+        <!-- Category label -->
+        <TextView
+            android:id="@+id/lblCategory"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Category"
+            android:textColor="#E9F0E8"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/etItemName" />
+
+        <!-- Category description -->
+        <TextView
+            android:id="@+id/lblCategoryDesc"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Select the category that best fits your item"
+            android:textColor="#E3E7E3"
+            android:textSize="12sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lblCategory" />
+
+        <!-- Category RadioGroup -->
+        <RadioGroup
+            android:id="@+id/radioGroupCategory"
+            android:layout_width="366dp"
+            android:layout_height="276dp"
+            android:layout_marginTop="6dp"
+            android:background="#E51F3C22"
+            android:orientation="vertical"
+            android:padding="12dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lblCategoryDesc">
+
+            <RadioButton
+                android:id="@+id/radioShelter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:buttonTint="#FF7043"
+                android:fontFamily="casual"
+                android:text="Shelter"
+                android:textColor="#D0E8D0"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <RadioButton
+                android:id="@+id/radioFood"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:buttonTint="#FF7043"
+                android:fontFamily="casual"
+                android:text="Food"
+                android:textColor="#D0E8D0"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <RadioButton
+                android:id="@+id/radioSafety"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:buttonTint="#FF7043"
+                android:fontFamily="casual"
+                android:text="Safety"
+                android:textColor="#D0E8D0"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <RadioButton
+                android:id="@+id/radioCooking"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:buttonTint="#FF7043"
+                android:fontFamily="casual"
+                android:text="Cooking"
+                android:textColor="#D0E8D0"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <RadioButton
+                android:id="@+id/radioFirstAid"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:buttonTint="#FF7043"
+                android:fontFamily="casual"
+                android:text="First Aid"
+                android:textColor="#D0E8D0"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+        </RadioGroup>
+
+        <!-- Category error message -->
+        <TextView
+            android:id="@+id/txtCategoryError"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textColor="#FF5252"
+            android:textSize="11sp"
+            app:layout_constraintTop_toBottomOf="@id/radioGroupCategory"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="4dp" />
+
+        <!-- Quantity label -->
+        <TextView
+            android:id="@+id/lblQuantity"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Quantity"
+            android:textColor="#FAFDFA"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/txtCategoryError" />
+
+        <!-- Quantity description -->
+        <TextView
+            android:id="@+id/lblQuantityDesc"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="How many of this item are you packing? (numbers only)"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lblQuantity" />
+
+        <!-- Quantity input -->
+        <EditText
+            android:id="@+id/etQuantity"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:hint="e.g.  2"
+            android:textColorHint="#4A5C4A"
+            android:inputType="number"
+            android:padding="10dp"
+            android:textColor="#D0E8D0"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lblQuantityDesc" />
+
+        <!-- Notes label -->
+        <TextView
+            android:id="@+id/lblComments"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Notes / Comments"
+            android:textColor="#ECF6EA"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/etQuantity" />
+
+        <!-- Notes description -->
+        <TextView
+            android:id="@+id/lblCommentsDesc"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Any extra packing tips or details? (optional)"
+            android:textColor="#F5F8F4"
+            android:textSize="12sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lblComments" />
+
+        <!-- Notes input -->
+        <EditText
+            android:id="@+id/etComments"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:hint="e.g.  4-person waterproof"
+            android:textColorHint="#4A5C4A"
+            android:padding="10dp"
+            android:textColor="#D0E8D0"
+            android:textSize="14sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lblCommentsDesc" />
+
+        <!-- SAVE ITEM BUTTON -->
+        <Button
+            android:id="@+id/btnSaveItem"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:backgroundTint="#1F3C22"
+            android:text="Save Item"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/etComments" />
+
+        <!-- VIEW GEAR LIST BUTTON -->
+        <Button
+            android:id="@+id/btnViewList"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#1F3C22"
+            android:text="View Gear List"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/btnSaveItem" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
